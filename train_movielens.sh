@@ -1,0 +1,22 @@
+python -u main.py \
+--mode train \
+--batch_size 4 \
+--accumulate_grad_batches 16 \
+--dataset movielens_data \
+--data_dir data/ref/movielens \
+--cans_num 20 \
+--prompt_path ./prompt/movie.txt \
+--rec_embed SASRec \
+--llm_tuning freeze_lora \
+--llm_path ../llama \
+--rec_model_path ./rec_model/movielens.pt \
+--ckpt_path ./checkpoints/movielens.ckpt \
+--ckpt_dir ./checkpoints/movielens_six_freezelora_pro_emb_save_full_data/ \
+--output_dir ./output/movielens_six_freezelora_pro_emb_save_full_data/ \
+--log_dir movielens_six_freezelora_pro_emb_save_full_data \
+--lr_warmup_start_lr 1e-6 \
+--lr 5e-4 \
+--lr_decay_min_lr 1e-6 \
+--max_epochs 10 \
+--check_val_every_n_epoch 1 \
+--gradient_clip_val 1.0

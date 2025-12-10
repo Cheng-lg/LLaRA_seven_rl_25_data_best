@@ -1,0 +1,21 @@
+python -u main.py \
+--mode train \
+--batch_size 4 \
+--accumulate_grad_batches 16 \
+--dataset movielens_data \
+--data_dir data/ref/movielens \
+--cans_num 20 \
+--prompt_path ./prompt/movie.txt \
+--rec_embed SASRec \
+--llm_tuning lora \
+--llm_path ../llama \
+--rec_model_path ./rec_model/movielens.pt \
+--ckpt_dir ./checkpoints/movielens_rq_full_zhengze/ \
+--output_dir ./output/movielens_rq_full_zhengze/ \
+--log_dir movielens_rq_full_zhengze \
+--lr_warmup_start_lr 3e-6 \
+--lr 8e-5 \
+--lr_decay_min_lr 3e-6 \
+--max_epochs 15 \
+--check_val_every_n_epoch 1 \
+--gradient_clip_val 1.0

@@ -1,0 +1,1684 @@
+Item_ID,Movie_Title,Code_L1,Code_L2,Code_L3
+0,Toy Story,49,230,106
+1,GoldenEye,189,107,238
+2,Four Rooms,192,126,9
+3,Get Shorty,117,117,244
+4,Copycat,185,87,209
+5,Shanghai Triad (Yao a yao yao dao waipo qiao),92,244,18
+6,Twelve Monkeys,49,186,43
+7,Babe,135,143,152
+8,Dead Man Walking,199,191,3
+9,Richard III,108,98,231
+10,Seven (Se7en),119,177,232
+11,The Usual Suspects,108,38,147
+12,Mighty Aphrodite,218,90,117
+13,"Postino, Il",199,180,0
+14,Mr. Holland's Opus,49,19,196
+15,French Twist (Gazon maudit),93,72,52
+16,From Dusk Till Dawn,99,107,213
+17,The White Balloon,93,182,199
+18,Antonia's Line,55,5,135
+19,Angels and Insects,237,126,9
+20,Muppet Treasure Island,86,118,188
+21,Braveheart,71,95,108
+22,Taxi Driver,108,212,130
+23,Rumble in the Bronx,127,161,35
+24,The Birdcage,31,195,162
+25,The Brothers McMullen,143,17,247
+26,Bad Boys,189,119,172
+27,Apollo 13,19,150,141
+28,Batman Forever,189,51,172
+29,Belle de jour,171,126,9
+30,Crimson Tide,20,121,137
+31,Crumb,247,196,60
+32,Desperado,20,78,31
+33,The Doom Generation,88,160,213
+34,Free Willy 2: The Adventure Home,6,229,61
+35,Mad Love,6,182,134
+36,Nadja,6,87,35
+37,The Net,90,83,51
+38,Strange Days,36,241,48
+39,"To Wong Foo, Thanks for Everything! Julie Newmar",189,195,218
+40,Billy Madison,229,126,9
+41,Clerks,108,193,137
+42,Disclosure,55,31,64
+43,Dolores Claiborne,36,165,172
+44,Eat Drink Man Woman,231,88,0
+45,Exotica,89,126,9
+46,Ed Wood,195,241,196
+47,Hoop Dreams,108,176,223
+48,I.Q.,3,191,255
+49,Star Wars,49,36,15
+50,Legends of the Fall,19,51,189
+51,The Madness of King George,206,191,196
+52,Natural Born Killers,99,85,183
+53,Outbreak,215,104,183
+54,The Professional,254,126,9
+55,Pulp Fiction,108,163,56
+56,Priest,210,126,9
+57,Quiz Show,117,92,166
+58,Three Colors: Red,108,195,93
+59,Three Colors: Blue,172,84,250
+60,Three Colors: White,116,20,131
+61,Stargate,36,186,169
+62,The Santa Clause,213,109,53
+63,The Shawshank Redemption,154,126,9
+64,What's Eating Gilbert Grape,116,122,189
+65,While You Were Sleeping,31,189,125
+66,Ace Ventura: Pet Detective,213,123,26
+67,The Crow,1,189,119
+68,Forrest Gump,19,58,244
+69,Four Weddings and a Funeral,249,126,9
+70,The Lion King,19,216,10
+71,The Mask,189,84,251
+72,Maverick,71,110,69
+73,Faster Pussycat! Kill! Kill!,1,1,244
+74,Brother Minister: The Assassination of Malcolm X,51,227,201
+75,Carlito's Way,67,131,60
+76,The Firm,43,126,9
+77,Free Willy,213,208,137
+78,The Fugitive,90,161,135
+79,Hot Shots! Part Deux,213,131,169
+80,The Hudsucker Proxy,143,109,57
+81,Jurassic Park,170,107,223
+82,Much Ado About Nothing,51,74,29
+83,Robert A. Heinlein's The Puppet Masters,22,75,194
+84,The Ref,170,127,49
+85,The Remains of the Day,231,64,232
+86,Searching for Bobby Fischer,117,103,253
+87,Sleepless in Seattle,31,160,89
+88,Blade Runner,119,109,188
+89,So I Married an Axe Murderer,3,247,236
+90,The Nightmare Before Christmas,99,101,92
+91,True Romance,181,30,234
+92,Welcome to the Dollhouse,199,120,30
+93,Home Alone,125,107,207
+94,Aladdin,125,24,13
+95,Terminator 2: Judgment Day,3,26,170
+96,Dances with Wolves,34,126,9
+97,The Silence of the Lambs,180,213,189
+98,Snow White and the Seven Dwarfs,125,212,15
+99,Fargo,195,246,95
+100,Heavy Metal,124,112,244
+101,The Aristocats,189,15,126
+102,All Dogs Go to Heaven 2,88,68,138
+103,Theodore Rex,6,182,41
+104,Sgt. Bilko,109,126,9
+105,Diabolique,41,36,30
+106,Moll Flanders,20,0,89
+107,Kids in the Hall: Brain Candy,103,126,9
+108,Mystery Science Theater 3000: The Movie,218,206,157
+109,Operation Dumbo Drop,36,157,29
+110,The Truth About Cats & Dogs,102,126,9
+111,Flipper,209,150,236
+112,"The Horseman on the Roof (Hussard sur le toit, Le)",133,126,9
+113,Wallace & Gromit: The Best of Aardman Animation,127,215,57
+114,The Haunted World of Edward D. Wood Jr.,47,126,9
+115,Cold Comfort Farm,132,219,90
+116,The Rock,49,143,231
+117,Twister,118,126,9
+118,Maya Lin: A Strong Clear Vision,21,85,131
+119,Striptease,227,252,254
+120,Independence Day (ID4),49,72,141
+121,The Cable Guy,227,213,69
+122,The Frighteners,218,183,52
+123,Lone Star,199,80,121
+124,Phenomenon,125,165,18
+125,The Spitfire Grill,245,226,41
+126,The Godfather,49,213,183
+127,Supercop,36,119,212
+128,Bound,183,242,67
+129,Kansas City,219,126,9
+130,Breakfast at Tiffany's,152,126,9
+131,The Wizard of Oz,31,89,18
+132,Gone with the Wind,66,126,9
+133,Citizen Kane,21,101,36
+134,2001: A Space Odyssey,19,125,76
+135,Mr. Smith Goes to Washington,4,20,180
+136,Big Night,199,206,14
+137,D3: The Mighty Ducks,127,137,244
+138,The Love Bug,124,160,250
+139,Homeward Bound: The Incredible Journey,227,39,108
+140,"20,000 Leagues Under the Sea",28,93,183
+141,Bedknobs and Broomsticks,105,126,9
+142,The Sound of Music,4,115,255
+143,Die Hard,189,114,19
+144,The Lawnmower Man,218,157,115
+145,Unhook the Stars,17,17,17
+146,The Long Kiss Goodnight,236,241,182
+147,The Ghost and the Darkness,236,67,46
+148,Jude,93,169,79
+149,Swingers,173,126,9
+150,Willy Wonka and the Chocolate Factory,88,209,157
+151,Sleeper,132,247,98
+152,A Fish Called Wanda,35,126,9
+153,Monty Python's Life of Brian,24,126,9
+154,Dirty Dancing,218,249,114
+155,Reservoir Dogs,231,154,19
+156,Platoon,143,67,238
+157,Weekend at Bernie's,189,140,100
+158,Basic Instinct,241,51,145
+159,Glengarry Glen Ross,67,80,16
+160,Top Gun,189,236,53
+161,On Golden Pond,124,130,171
+162,The Return of the Pink Panther,31,247,131
+163,The Abyss,218,6,229
+164,Jean de Florette,36,196,248
+165,Manon of the Spring (Manon des sources),11,158,161
+166,Private Benjamin,140,252,188
+167,Monty Python and the Holy Grail,121,126,9
+168,The Wrong Trousers,230,126,9
+169,Cinema Paradiso,199,121,107
+170,Delicatessen,26,37,243
+171,The Empire Strikes Back,71,62,220
+172,The Princess Bride,31,90,220
+173,Raiders of the Lost Ark,119,188,173
+174,Brazil,31,246,150
+175,Aliens,19,227,90
+176,The Good Bad and The Ugly,3,3,18
+177,12 Angry Men,108,218,175
+178,A Clockwork Orange,190,126,9
+179,Apocalypse Now,108,147,30
+180,Return of the Jedi,49,154,25
+181,GoodFellas,108,123,170
+182,Alien,108,42,90
+183,Army of Darkness,119,127,166
+184,Psycho,99,51,47
+185,The Blues Brothers,31,95,177
+186,The Godfather: Part II,108,38,204
+187,Full Metal Jacket,99,162,99
+188,A Grand Day Out,71,195,221
+189,Henry V,21,166,183
+190,Amadeus,108,140,48
+191,Raging Bull,108,159,228
+192,The Right Stuff,240,67,208
+193,The Sting,16,126,9
+194,The Terminator,49,125,195
+195,Dead Poets Society,146,80,218
+196,The Graduate,19,93,163
+197,Nikita (La Femme Nikita),78,73,27
+198,The Bridge on the River Kwai,4,107,252
+199,The Shining,99,163,181
+200,Evil Dead II,99,36,219
+201,Groundhog Day,31,46,159
+202,Unforgiven,240,232,135
+203,Back to the Future,31,185,3
+204,Patton,4,88,52
+205,Akira,159,103,91
+206,Cyrano de Bergerac,143,119,213
+207,Young Frankenstein,143,123,129
+208,This Is Spinal Tap,120,126,9
+209,Indiana Jones and the Last Crusade,49,70,203
+210,M*A*S*H,19,195,82
+211,The Unbearable Lightness of Being,223,110,197
+212,A Room with a View,202,126,9
+213,Pink Floyd - The Wall,170,109,226
+214,Field of Dreams,19,50,232
+215,When Harry Met Sally...,31,115,27
+216,Bram Stoker's Dracula,28,172,248
+217,Cape Fear,180,113,61
+218,A Nightmare on Elm Street,251,126,9
+219,The Mirror Has Two Faces,209,86,243
+220,Breaking the Waves,199,5,227
+221,Star Trek: First Contact,49,86,185
+222,Sling Blade,170,12,221
+223,Ridicule,199,164,157
+224,101 Dalmatians,227,165,210
+225,Die Hard 2,20,191,217
+226,Star Trek VI: The Undiscovered Country,213,19,248
+227,Star Trek: The Wrath of Khan,45,126,9
+228,Star Trek III: The Search for Spock,124,3,71
+229,Star Trek IV: The Voyage Home,1,95,178
+230,Batman Returns,146,236,198
+231,Young Guns,213,42,79
+232,Under Siege,189,93,94
+233,Jaws,180,198,244
+234,Mars Attacks!,209,205,91
+235,Citizen Ruth,218,12,192
+236,Jerry Maguire,153,126,9
+237,Raising Arizona,127,151,0
+238,Sneakers,31,10,211
+239,Beavis and Butt-head Do America,236,186,91
+240,The Last of the Mohicans,19,162,233
+241,Kolya,239,126,9
+242,Jungle2Jungle,22,216,103
+243,Smilla's Sense of Snow,178,126,9
+244,The Devil's Own,48,230,223
+245,Chasing Amy,183,186,132
+246,Turbo: A Power Rangers Movie,6,63,244
+247,Grosse Pointe Blank,77,126,9
+248,Austin Powers: International Man of Mystery,183,166,129
+249,The Fifth Element,216,126,9
+250,Shall We Dance?,199,79,244
+251,The Lost World: Jurassic Park,218,75,27
+252,The Pillow Book,55,165,231
+253,Batman & Robin,71,170,39
+254,My Best Friend's Wedding,241,48,34
+255,When the Cats Away (Chacun cherche son chat),100,143,156
+256,Men in Black,49,49,244
+257,Contact,127,178,200
+258,George of the Jungle,74,78,123
+259,Event Horizon,22,178,91
+260,Air Bud,7,35,214
+261,In the Company of Men,59,227,10
+262,Steel,55,160,61
+263,Mimic,48,211,137
+264,The Hunt for Red October,19,23,231
+265,Kull the Conqueror,22,176,228
+266,unknown,22,30,208
+267,Chasing Amy,57,142,102
+268,The Full Monty,98,36,199
+269,Gattaca,127,199,12
+270,Starship Troopers,90,248,87
+271,Good Will Hunting,27,191,12
+272,Heat,241,142,70
+273,Sabrina,218,147,111
+274,Sense and Sensibility,23,126,9
+275,Leaving Las Vegas,209,109,153
+276,Restoration,113,213,225
+277,Bed of Roses,132,245,244
+278,Once Upon a Time... When We Were Colored,83,126,9
+279,Up Close and Personal,132,48,94
+280,The River Wild,78,56,95
+281,A Time to Kill,49,59,244
+282,Emma,132,76,244
+283,Tin Cup,158,239,174
+284,Secrets & Lies,135,28,134
+285,The English Patient,132,130,200
+286,Marvin's Room,221,126,9
+287,Scream,44,126,9
+288,Evita,150,223,162
+289,Fierce Creatures,55,147,218
+290,Absolute Power,236,92,14
+291,Rosewood,59,160,217
+292,Donnie Brasco,3,251,149
+293,Liar Liar,49,180,201
+294,Breakdown,183,50,1
+295,"Promesse, La",55,111,22
+296,Ulee's Gold,199,207,196
+297,Face/Off,183,254,183
+298,Hoodlum,74,114,65
+299,Air Force One,51,30,28
+300,In & Out,119,57,179
+301,L.A. Confidential,58,87,10
+302,Ulee's Gold,59,9,168
+303,Fly Away Home,126,126,9
+304,The Ice Storm,59,222,194
+305,"Mrs. Brown (Her Majesty, Mrs. Brown)",59,187,63
+306,The Devil's Advocate,59,80,80
+307,FairyTale: A True Story,60,126,9
+308,Deceiver,159,160,56
+309,The Rainmaker,98,116,181
+310,The Wings of the Dove,78,86,71
+311,Midnight in the Garden of Good and Evil,7,182,231
+312,Titanic,27,140,247
+313,3 Ninjas: High Noon At Mega Mountain,6,63,244
+314,Apt Pupil,203,126,9
+315,As Good As It Gets,29,126,9
+316,In the Name of the Father,67,210,159
+317,Schindler's List,108,80,230
+318,Everyone Says I Love You,59,242,97
+319,Paradise Lost: The Child Murders at Robin Hood Hills,90,165,140
+320,Mother,86,20,142
+321,Murder at 1600,151,12,21
+322,Dante's Peak,75,126,9
+323,Lost Highway,170,246,141
+324,Crash,222,126,9
+325,G.I. Jane,59,241,28
+326,Cop Land,5,126,9
+327,Conspiracy Theory,183,199,108
+328,Desperate Measures,42,126,9
+329,187,241,4,60
+330,The Edge,59,189,10
+331,Kiss the Girls,51,247,28
+332,The Game,98,194,78
+333,U Turn,164,126,9
+334,How to Be a Player,27,96,60
+335,Playing God,51,148,227
+336,The House of Yes,188,223,229
+337,Bean,57,188,0
+338,Mad City,27,14,218
+339,Boogie Nights,196,126,9
+340,Critical Care,59,221,134
+341,The Man Who Knew Too Little,95,32,96
+342,Alien: Resurrection,30,126,9
+343,The Apostle,78,139,211
+344,Deconstructing Harry,27,74,242
+345,Jackie Brown,27,85,137
+346,Wag the Dog,98,89,243
+347,Desperate Measures,80,194,253
+348,Hard Rain,22,207,120
+349,Fallen,98,98,149
+350,The Prophecy II,151,208,134
+351,Spice World,78,68,191
+352,Deep Rising,80,208,149
+353,The Wedding Singer,27,108,172
+354,Sphere,27,110,152
+355,The Client,2,230,56
+356,One Flew Over the Cuckoo's Nest,21,80,247
+357,Spawn,151,188,6
+358,The Assignment,59,83,228
+359,Wonderland,57,87,85
+360,Incognito,159,182,137
+361,Blues Brothers 2000,57,84,116
+362,Sudden Death,209,213,54
+363,Ace Ventura: When Nature Calls,201,126,9
+364,Powder,88,201,253
+365,Dangerous Minds,141,126,9
+366,Clueless,189,7,63
+367,Bio-Dome,114,126,9
+368,Black Sheep,146,116,47
+369,Mary Reilly,68,4,225
+370,The Bridges of Madison County,209,43,230
+371,Jeffrey,189,31,50
+372,Judge Dredd,55,114,110
+373,Mighty Morphin Power Rangers: The Movie,80,211,234
+374,Showgirls,57,240,56
+375,Houseguest,213,34,164
+376,Heavyweights,191,126,9
+377,Miracle on 34th Street,193,126,9
+378,Tales From the Crypt Presents: Demon Knight,22,54,14
+379,Star Trek: Generations,65,249,217
+380,Muriel's Wedding,31,253,124
+381,"The Adventures of Priscilla, Queen of the Desert",231,247,78
+382,The Flintstones,209,170,72
+383,Naked Gun 33 1/3: The Final Insult,182,126,9
+384,True Lies,52,35,128
+385,Addams Family Values,70,57,36
+386,The Age of Innocence,198,126,9
+387,Beverly Hills Cop III,80,153,61
+388,Black Beauty,223,68,14
+389,Fear of a Black Hat,206,71,213
+390,Last Action Hero,213,88,36
+391,The Man Without a Face,124,116,91
+392,Mrs. Doubtfire,84,126,9
+393,Radioland Murders,209,145,5
+394,Robin Hood: Men in Tights,213,26,38
+395,Serial Mom,220,220,100
+396,Striking Distance,159,77,29
+397,Super Mario Bros.,189,182,22
+398,The Three Musketeers,218,192,214
+399,The Little Rascals,81,243,189
+400,The Brady Bunch Movie,213,181,189
+401,Ghost,31,84,51
+402,Batman,99,189,238
+403,Pinocchio,99,155,24
+404,Mission: Impossible,224,126,9
+405,Thinner,255,126,9
+406,Spy Hard,227,207,232
+407,A Close Shave,17,41,61
+408,Jack,236,43,44
+409,Kingpin,131,126,9
+410,The Nutty Professor,209,209,47
+411,A Very Brady Sequel,234,126,9
+412,Tales from the Crypt Presents: Bordello of Blood,236,44,119
+413,My Favorite Year,241,142,122
+414,The Apple Dumpling Gang,209,128,214
+415,Old Yeller,124,17,24
+416,The Parent Trap,138,126,9
+417,Cinderella,31,150,130
+418,Mary Poppins,4,90,62
+419,Alice in Wonderland,125,162,86
+420,William Shakespeare's Romeo and Juliet,26,236,42
+421,Aladdin and the King of Thieves,36,202,247
+422,E.T. the Extra-Terrestrial,19,115,142
+423,Children of the Corn: The Gathering,6,96,5
+424,Bob Roberts,186,25,111
+425,The Transformers: The Movie,185,185,185
+426,To Kill a Mockingbird,88,114,27
+427,Harold and Maude,143,142,129
+428,The Day the Earth Stood Still,149,126,9
+429,Duck Soup,28,109,101
+430,Highlander,181,162,188
+431,Fantasia,124,187,75
+432,Heathers,195,53,150
+433,Forbidden Planet,79,126,9
+434,Butch Cassidy and the Sundance Kid,235,126,9
+435,A American Werewolf in Londonn,99,233,130
+436,Amityville 1992: It's About Time,6,63,244
+437,Amityville 3-D,6,63,244
+438,Amityville: A New Generation,6,63,244
+439,Amityville II: The Possession,188,96,241
+440,The Amityville Horror,36,205,100
+441,The Amityville Curse,6,63,244
+442,The Birds,99,82,229
+443,The Blob,220,139,139
+444,The Body Snatcher,4,170,230
+445,Burnt Offerings,236,9,120
+446,Carrie,144,44,184
+447,The Omen,90,142,74
+448,Star Trek: The Motion Picture,104,126,9
+449,Star Trek V: The Final Frontier,57,192,241
+450,Grease,3,232,32
+451,Jaws 2,90,36,131
+452,Jaws 3-D,151,168,205
+453,Bastard Out of Carolina,86,243,51
+454,Jackie Chan's First Strike,49,75,253
+455,Beverly Hills Ninja,236,47,214
+456,Free Willy 3: The Rescue,55,103,42
+457,Nixon,236,74,52
+458,"Cry, the Beloved Country",132,102,90
+459,The Crossing Guard,236,51,42
+460,Smoke,63,126,9
+461,Like Water For Chocolate (Como agua para chocolate),93,100,244
+462,The Secret of Roan Inish,143,185,170
+463,Vanya on 42nd Street,20,184,149
+464,The Jungle Book,90,252,8
+465,Red Rock West,97,126,9
+466,A Bronx Tale,94,126,9
+467,Rudy,28,67,33
+468,Short Cuts,76,114,18
+469,Tombstone,189,130,136
+470,Courage Under Fire,243,126,9
+471,Dragonheart,41,209,41
+472,James and the Giant Peach,217,217,254
+473,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,116,236,193
+474,Trainspotting,176,126,9
+475,The First Wives Club,125,7,1
+476,Matilda,31,19,91
+477,The Philadelphia Story,132,185,41
+478,Vertigo,116,65,52
+479,North by Northwest,4,2,176
+480,The Apartment,180,223,206
+481,Some Like It Hot,108,85,122
+482,Casablanca,108,120,175
+483,The Maltese Falcon,116,130,125
+484,My Fair Lady,51,84,220
+485,Sabrina,116,62,157
+486,Roman Holiday,21,90,2
+487,Sunset Blvd.,21,3,108
+488,Notorious,21,242,181
+489,To Catch a Thief,93,122,36
+490,The Adventures of Robin Hood,165,126,9
+491,East of Eden,4,69,130
+492,The Thin Man,69,222,150
+493,His Girl Friday,70,223,66
+494,Around the World in 80 Days,4,132,101
+495,It's a Wonderful Life,4,121,164
+496,Bringing Up Baby,4,12,116
+497,The African Queen,157,126,9
+498,Cat on a Hot Tin Roof,51,128,184
+499,Fly Away Home,189,176,62
+500,Dumbo,36,73,183
+501,Bananas,31,148,68
+502,The Candidate,28,82,190
+503,Bonnie and Clyde,99,108,102
+504,Dial M for Murder,159,109,46
+505,Rebel Without a Cause,151,154,122
+506,A Streetcar Named Desire,175,126,9
+507,The People vs. Larry Flynt,86,246,86
+508,My Left Foot,127,232,67
+509,The Magnificent Seven,4,114,200
+510,Lawrence of Arabia,108,34,64
+511,Wings of Desire,159,53,92
+512,The Third Man,116,213,214
+513,Annie Hall,122,126,9
+514,"Boot, Das",248,126,9
+515,Local Hero,143,228,134
+516,Manhattan,181,73,169
+517,Miller's Crossing,170,128,125
+518,The Treasure of the Sierra Madre,108,191,207
+519,The Great Escape,4,188,230
+520,The Deer Hunter,144,213,241
+521,Down by Law,17,230,147
+522,Cool Hand Luke,116,222,211
+523,The Great Dictator,170,185,218
+524,The Big Sleep,69,19,68
+525,Ben-Hur,71,82,213
+526,Gandhi,19,114,86
+527,The Killing Fields,4,161,27
+528,My Life as a Dog (Mitt liv som hund),220,86,8
+529,The Man Who Would Be King,129,37,88
+530,Shine,108,140,254
+531,Kama Sutra: A Tale of Love,28,144,170
+532,The Daytrippers,78,187,105
+533,Traveller,7,87,7
+534,Addicted to Love,81,192,162
+535,Ponette,236,158,77
+536,My Own Private Idaho,170,230,135
+537,Anastasia,36,160,20
+538,Mouse Hunt,22,86,243
+539,Money Train,236,162,20
+540,Mortal Kombat,90,26,66
+541,Pocahontas,189,29,96
+542,"Misérables, Les",69,9,253
+543,Things to Do in Denver when You're Dead,236,27,28
+544,Vampire in Brooklyn,6,63,154
+545,Broken Arrow,236,104,198
+546,The Young Poisoner's Handbook,96,126,9
+547,The NeverEnding Story III,6,133,96
+548,Rob Roy,99,74,148
+549,Die Hard: With a Vengeance,189,44,254
+550,Lord of Illusions,6,118,245
+551,Species,213,214,32
+552,A Walk in the Clouds,51,40,59
+553,Waterworld,172,193,139
+554,White Man's Burden,80,160,42
+555,Wild Bill,159,183,252
+556,Farinelli: il castrato,146,89,60
+557,Heavenly Creatures,231,233,163
+558,Interview with the Vampire,160,126,9
+559,A Kid in King Arthur's Court,4,129,157
+560,Mary Shelley's Frankenstein,213,104,4
+561,The Quick and the Dead,36,159,161
+562,Stephen King's The Langoliers,68,15,6
+563,Tales from the Hood,67,248,240
+564,Village of the Damned,28,156,244
+565,Clear and Present Danger,90,95,87
+566,Wes Craven's New Nightmare,36,118,235
+567,Speed,3,53,58
+568,Wolf,146,51,212
+569,Wyatt Earp,140,42,192
+570,Another Stakeout,78,254,185
+571,Blown Away,86,24,233
+572,Body Snatchers,151,192,164
+573,Boxing Helena,68,173,230
+574,City Slickers II: The Legend of Curly's Gold,51,178,246
+575,Cliffhanger,150,22,127
+576,Coneheads,71,68,100
+577,Demolition Man,213,146,192
+578,Fatal Instinct,151,190,133
+579,"The Englishman Who Went Up a Hill, But Came Down a Mountain",124,11,252
+580,Kalifornia,2,88,251
+581,The Piano,170,140,38
+582,Romeo Is Bleeding,71,51,70
+583,The Secret Garden,107,126,9
+584,Son in Law,151,166,222
+585,Terminal Velocity,3,211,239
+586,The Hour of the Pig,124,18,41
+587,Beauty and the Beast,161,126,9
+588,The Wild Bunch,119,105,244
+589,Hellraiser: Bloodline,6,87,178
+590,Primal Fear,189,80,231
+591,True Crime,231,132,134
+592,Stalingrad,100,207,191
+593,Heavy,100,87,85
+594,The Fan,236,187,161
+595,The Hunchback of Notre Dame,125,189,246
+596,Eraser,218,43,217
+597,The Big Squeeze,6,96,244
+598,Police Story 4: Project S (Chao ji ji hua),6,63,244
+599,Daniel Defoe's Robinson Crusoe,6,63,244
+600,For Whom the Bell Tolls,225,126,9
+601,A American in Parisn,28,146,16
+602,Rear Window,168,126,9
+603,It Happened One Night,4,215,43
+604,Meet Me in St. Louis,252,126,9
+605,All About Eve,116,181,80
+606,Rebecca,181,51,135
+607,Spellbound,69,34,175
+608,Father of the Bride,174,126,9
+609,Gigi,4,210,141
+610,Laura,4,12,185
+611,Lost Horizon,100,165,207
+612,My Man Godfrey,4,51,146
+613,Giant,67,243,113
+614,The 39 Steps,116,143,53
+615,Night of the Living Dead,80,191,160
+616,"The Blue Angel (Blaue Engel, Der)",159,86,194
+617,Picnic,115,126,9
+618,Extreme Measures,20,116,100
+619,The Chamber,41,230,32
+620,"Davy Crockett, King of the Wild Frontier",213,140,157
+621,Swiss Family Robinson,28,179,241
+622,Angels in the Outfield,189,217,45
+623,The Three Caballeros,36,181,151
+624,The Sword in the Stone,124,106,244
+625,So Dear to My Heart,6,63,244
+626,Robin Hood: Prince of Thieves,99,131,201
+627,Sleepers,236,46,229
+628,Victor/Victoria,166,126,9
+629,The Great Race,86,223,250
+630,The Crying Game,51,230,181
+631,Sophie's Choice,88,213,253
+632,A Christmas Carol,215,237,8
+633,Microcosmos: Le peuple de l'herbe,21,177,65
+634,The Fog,2,168,160
+635,Escape from New York,99,44,224
+636,The Howling,22,192,245
+637,"The Return of Martin Guerre (Retour de Martin Guerre, Le)",116,92,181
+638,"The Tin Drum (Blechtrommel, Die)",116,23,185
+639,The Cook the Thief His Wife & Her Lover,150,151,67
+640,Paths of Glory,244,126,9
+641,The Grifters,194,126,9
+642,The Innocent,22,103,176
+643,The Thin Blue Line,70,88,168
+644,Paris Is Burning,240,132,51
+645,Once Upon a Time in the West,4,252,230
+646,Ran,195,201,130
+647,The Quiet Man,71,249,31
+648,Once Upon a Time in America,181,98,221
+649,"The Seventh Seal (Sjunde inseglet, Det)",69,189,29
+650,Glory,137,126,9
+651,Rosencrantz and Guildenstern Are Dead,116,155,37
+652,Touch of Evil,180,170,214
+653,Chinatown,240,62,150
+654,Stand by Me,19,27,186
+655,M,9,126,9
+656,The Manchurian Candidate,206,192,14
+657,Pump Up the Volume,181,21,60
+658,Arsenic and Old Lace,116,152,10
+659,Fried Green Tomatoes,19,135,137
+660,High Noon,69,93,241
+661,Somewhere in Time,88,189,3
+662,Being There,195,47,23
+663,"Paris, Texas",111,126,9
+664,Alien 3,36,62,81
+665,Blood For Dracula (Andy Warhol's Dracula),6,63,244
+666,Audrey Rose,116,169,116
+667,Blood Beach,86,37,157
+668,Body Parts,223,41,120
+669,Body Snatchers,151,138,244
+670,Bride of Frankenstein,4,249,155
+671,Candyman,22,191,29
+672,Cape Fear,46,126,9
+673,Cat People,2,248,173
+674,"Nosferatu (Nosferatu, eine Symphonie des Grauens)",186,178,186
+675,The Crucible,101,126,9
+676,Fire on the Mountain,6,63,244
+677,Volcano,22,189,160
+678,Conan the Barbarian,90,23,101
+679,Kull the Conqueror,22,199,151
+680,Wishmaster,11,37,4
+681,I Know What You Did Last Summer,147,126,9
+682,Rocket Man,127,227,141
+683,In the Line of Fire,19,214,255
+684,Executive Decision,189,188,177
+685,A Perfect World,36,104,41
+686,McHale's Navy,52,71,181
+687,Leave It to Beaver,22,160,54
+688,The Jackal,48,48,48
+689,Seven Years in Tibet,59,99,244
+690,Dark City,68,185,57
+691,The American President,31,51,220
+692,Casino,241,147,213
+693,Persuasion,227,196,168
+694,Kicking and Screaming,240,55,235
+695,City Hall,86,67,145
+696,The Basketball Diaries,146,13,151
+697,The Browning Version,78,190,149
+698,Little Women,116,169,33
+699,Miami Rhapsody,223,240,192
+700,"The Wonderful, Horrible Life of Leni Riefenstahl",93,60,5
+701,Barcelona,139,126,9
+702,Widows' Peak,28,94,243
+703,The House of the Spirits,36,195,250
+704,Singin' in the Rain,181,213,20
+705,Bad Moon,78,207,63
+706,Enchanted April,227,38,250
+707,"Sex, Lies, and Videotape",181,196,224
+708,Strictly Ballroom,197,126,9
+709,Better Off Dead...,170,66,151
+710,The Substance of Fire,55,229,225
+711,Tin Men,206,110,139
+712,Othello,73,126,9
+713,Carrington,80,55,228
+714,To Die For,223,232,198
+715,Home for the Holidays,65,181,56
+716,The Juror,236,218,101
+717,In the Bleak Midwinter,85,126,9
+718,Canadian Bacon,55,16,35
+719,First Knight,213,93,222
+720,Mallrats,67,120,116
+721,Nine Months,236,98,52
+722,Boys on the Side,106,126,9
+723,Circle of Friends,51,188,92
+724,Exit to Eden,215,229,215
+725,Fluke,57,234,105
+726,Immortal Beloved,67,23,126
+727,Junior,213,236,240
+728,Nell,99,14,79
+729,"Queen Margot (Reine Margot, La)",13,126,9
+730,"Corrina, Corrina",41,57,61
+731,Dave,81,84,205
+732,Go Fish,69,173,74
+733,Made in America,68,254,241
+734,Philadelphia,67,136,238
+735,Shadowlands,132,123,245
+736,Sirens,170,205,229
+737,Threesome,218,97,36
+738,Pretty Woman,86,10,78
+739,Jane Eyre,93,98,156
+740,The Last Supper,86,148,8
+741,Ransom,158,210,71
+742,The Crow: City of Angels,78,152,138
+743,Michael Collins,93,216,99
+744,The Ruling Class,51,217,6
+745,Real Genius,31,237,234
+746,Benny & Joon,143,144,241
+747,The Saint,250,9,121
+748,The MatchMaker,22,64,253
+749,Amistad,27,125,188
+750,Tomorrow Never Dies,27,157,204
+751,The Replacement Killers,151,207,203
+752,Burnt By the Sun,78,238,244
+753,Red Corner,59,67,131
+754,Jumanji,156,126,9
+755,Father of the Bride Part II,11,108,73
+756,Across the Sea of Time,78,229,105
+757,Lawnmower Man 2: Beyond Cyberspace,159,192,176
+758,Fair Game,80,233,187
+759,Screamers,238,207,164
+760,Nick of Time,41,230,150
+761,Beautiful Girls,184,126,9
+762,Happy Gilmore,236,222,217
+763,If Lucy Fell,159,95,189
+764,Boomerang,151,160,94
+765,Man of the Year,11,102,166
+766,The Addiction,57,183,187
+767,Casper,125,150,68
+768,Congo,36,71,95
+769,Devil in a Blue Dress,36,122,47
+770,Johnny Mnemonic,55,39,109
+771,Kids,112,126,9
+772,Mute Witness,180,180,180
+773,The Prophecy,36,44,215
+774,Something to Talk About,204,126,9
+775,Three Wishes,88,223,171
+776,Castle Freak,6,63,244
+777,Don Juan DeMarco,91,126,9
+778,Drop Zone,55,109,251
+779,Dumb & Dumber,188,109,90
+780,French Kiss,232,126,9
+781,Little Odessa,90,197,122
+782,Milk Money,213,219,166
+783,Beyond Bedlam,6,63,244
+784,Only You,189,34,69
+785,The Perez Family,10,126,9
+786,Roommates,181,225,104
+787,Relative Fear,6,63,244
+788,Swimming with Sharks,86,183,250
+789,Tommy Boy,86,134,100
+790,The Baby-Sitters Club,78,167,154
+791,Bullets Over Broadway,1,165,214
+792,Crooklyn,69,166,56
+793,It Could Happen to You,242,126,9
+794,Richie Rich,231,50,22
+795,Speechless,189,204,176
+796,Timecop,213,85,127
+797,Bad Company,100,234,42
+798,Boys Life,78,122,166
+799,In the Mouth of Madness,22,35,68
+800,The Air Up There,213,36,216
+801,Hard Target,253,126,9
+802,Heaven & Earth,11,212,151
+803,Jimmy Hollywood,57,85,196
+804,Manhattan Murder Mystery,76,204,61
+805,Menace II Society,108,44,153
+806,Poetic Justice,209,227,0
+807,The Program,188,192,53
+808,Rising Sun,218,230,140
+809,The Shadow,38,211,149
+810,Thirty-Two Short Films About Glenn Gould,188,212,132
+811,Andre,146,86,176
+812,The Celluloid Closet,135,77,242
+813,A Great Day in Harlem,6,63,243
+814,One Fine Day,236,180,183
+815,Candyman: Farewell to the Flesh,11,211,6
+816,Frisk,6,221,149
+817,Girl 6,55,222,183
+818,Eddie,233,126,9
+819,Space Jam,125,118,45
+820,Mrs. Winterbourne,68,53,199
+821,Faces,231,170,152
+822,Mulholland Falls,159,108,226
+823,The Great White Hype,57,108,181
+824,The Arrival,236,132,145
+825,The Phantom,41,170,107
+826,Daylight,236,92,90
+827,Alaska,78,25,174
+828,Fled,236,69,45
+829,Power 98,6,63,244
+830,Escape from L.A.,236,172,252
+831,Bogus,207,126,9
+832,Bulletproof,86,42,103
+833,Halloween: The Curse of Michael Myers,99,36,67
+834,The Gay Divorcee,93,186,175
+835,Ninotchka,116,39,146
+836,Meet John Doe,21,153,24
+837,In the Line of Duty 2,6,35,61
+838,Loch Ness,65,65,65
+839,Last Man Standing,90,83,138
+840,The Glimmer Man,209,92,17
+841,Pollyanna,0,126,9
+842,The Shaggy Dog,188,191,253
+843,Freeway,92,173,96
+844,That Thing You Do!,150,53,101
+845,To Gillian on Her 37th Birthday,209,54,11
+846,Looking for Richard,159,33,244
+847,"Murder, My Sweet",116,89,162
+848,Days of Thunder,136,126,9
+849,A Perfect Candidate,100,118,227
+850,Two or Three Things I Know About Her,38,208,50
+851,The Bloody Child,6,63,244
+852,Braindead,87,126,9
+853,Bad Taste,25,126,9
+854,Diva,181,20,232
+855,Night on Earth,150,86,38
+856,Paris Was a Woman,11,15,5
+857,Amityville: Dollhouse,6,63,244
+858,April Fool's Day,39,60,210
+859,The Believers,22,87,42
+860,Nosferatu a Venezia,55,223,167
+861,Jingle All the Way,213,230,243
+862,"The Garden of Finzi-Contini (Giardino dei Finzi-Contini, Il)",93,135,93
+863,My Fellow Americans,241,147,129
+864,The Ice Storm,214,126,9
+865,Michael,151,209,179
+866,The Whole Wide World,220,80,150
+867,Hearts and Minds,100,11,152
+868,Fools Rush In,61,126,9
+869,Touch,151,77,171
+870,Vegas Vacation,246,126,9
+871,Love Jones,40,126,9
+872,Picture Perfect,51,144,21
+873,Career Girls,59,193,107
+874,She's So Lovely,22,0,179
+875,Money Talks,22,168,148
+876,Excess Baggage,22,223,184
+877,That Darn Cat!,22,118,24
+878,The Peacemaker,27,34,158
+879,Soul Food,74,153,169
+880,Money Talks,74,18,138
+881,Washington Square,211,126,9
+882,Telling Lies in America,159,0,242
+883,Year of the Horse,6,208,61
+884,Phantoms,6,37,165
+885,A Life Less Ordinary,119,71,140
+886,Eve's Bayou,159,15,4
+887,One Night Stand,22,182,40
+888,The Tango Lesson,74,240,93
+889,Mortal Kombat: Annihilation,90,235,168
+890,Bent,6,63,244
+891,Flubber,57,170,91
+892,For Richer or Poorer,51,227,67
+893,Home Alone 3,78,208,61
+894,Scream 2,250,250,250
+895,The Sweet Hereafter,12,126,9
+896,Time Tracers,6,63,244
+897,The Postman,59,127,132
+898,The Winter Guest,100,0,209
+899,Kundun,27,34,136
+900,Mr. Magoo,6,22,149
+901,The Big Lebowski,27,193,174
+902,Afterglow,78,102,147
+903,Ma vie en rose (My Life in Pink),78,90,15
+904,Great Expectations,100,207,80
+905,Oscar & Lucinda,100,57,233
+906,Vermin,159,96,96
+907,Half Baked,59,211,243
+908,Dangerous Beauty,78,96,237
+909,Nil By Mouth,6,133,244
+910,Twilight,6,63,244
+911,U.S. Marshalls,6,182,178
+912,Love and Death on Long Island,78,229,96
+913,Wild Things,125,125,202
+914,Primary Colors,95,197,19
+915,Lost in Space,151,226,8
+916,Mercury Rising,78,229,152
+917,City of Angels,80,139,42
+918,The City of Lost Children,199,213,255
+919,Two Bits,11,229,6
+920,Farewell My Concubine,132,24,52
+921,Dead Man,159,193,234
+922,Raise the Red Lantern,116,74,132
+923,White Squall,223,127,254
+924,Unforgettable,20,128,209
+925,Down Periscope,238,147,137
+926,"The Flower of My Secret (Flor de mi secreto, La)",100,32,61
+927,The Craft,236,214,157
+928,Harriet the Spy,240,90,45
+929,Chain Reaction,33,126,9
+930,The Island of Dr. Moreau,241,243,247
+931,First Kid,41,182,216
+932,The Funeral,236,248,205
+933,The Preacher's Wife,41,165,241
+934,Paradise Road,223,168,223
+935,Brassed Off,20,253,152
+936,A Thousand Acres,209,94,105
+937,A Smile Like Yours,213,187,30
+938,Murder in the First,146,214,123
+939,Airheads,188,70,13
+940,With Honors,148,126,9
+941,What's Love Got to Do with It,68,160,51
+942,Killing Zoe,3,230,254
+943,Renaissance Man,188,57,163
+944,Charade,195,233,172
+945,The Fox and the Hound,146,241,126
+946,"The Big Blue (Grand bleu, Le)",240,35,223
+947,Booty Call,134,126,9
+948,How to Make an American Quilt,123,126,9
+949,Georgia,62,141,152
+950,The Indian in the Cupboard,213,124,244
+951,Blue in the Face,218,253,189
+952,Unstrung Heroes,67,244,85
+953,Unzipped,100,197,165
+954,Before Sunrise,88,191,37
+955,Nobody's Fool,240,247,130
+956,Pushing Hands,100,181,120
+957,To Live (Huozhe),188,197,67
+958,Dazed and Confused,53,126,9
+959,Naked,69,56,176
+960,Orlando,188,222,108
+961,Ruby in Paradise,195,52,244
+962,Some Folks Call It a Sling Blade,8,213,221
+963,A Month by the Lake,100,148,203
+964,Funny Face,143,68,21
+965,A Affair to Remembern,36,171,165
+966,Little Lord Fauntleroy,36,253,13
+967,The Inspector General,78,203,89
+968,Winnie the Pooh and the Blustery Day,4,130,93
+969,Hear My Song,100,50,213
+970,Mediterraneo,20,180,35
+971,Passion Fish,181,86,180
+972,Grateful Dead,78,34,250
+973,Eye for an Eye,78,153,145
+974,Fear,227,136,100
+975,Solo,74,19,11
+976,The Substitute,140,92,47
+977,Heaven's Prisoners,86,227,211
+978,The Trigger Effect,236,160,143
+979,Mother Night,236,125,236
+980,Dangerous Ground,11,207,105
+981,Maximum Risk,213,51,93
+982,The Rich Man's Wife,57,11,242
+983,Shadow Conspiracy,59,53,109
+984,Blood & Wine,223,19,161
+985,Turbulence,159,35,180
+986,Underworld,100,229,85
+987,The Beautician and the Beast,55,13,119
+988,Cats Don't Dance,236,132,157
+989,Anna Karenina,80,254,41
+990,Keys to Tulsa,151,22,60
+991,Head Above Water,6,174,244
+992,Hercules,71,44,179
+993,The Last Time I Committed Suicide,220,168,165
+994,"Kiss Me, Guido",150,157,60
+995,The Big Green,68,54,116
+996,Stuart Saves His Family,189,227,233
+997,Cabin Boy,236,211,164
+998,Clean Slate,220,68,41
+999,Lightning Jack,213,170,38
+1000,The Stupids,159,230,59
+1001,The Pest,57,225,192
+1002,That Darn Cat!,227,87,243
+1003,Geronimo: An American Legend,223,176,83
+1004,"The Double vie de Véronique, La (Double Life of Veronique)",69,218,89
+1005,Until the End of the World (Bis ans Ende der Welt),64,126,9
+1006,Waiting for Guffman,113,169,83
+1007,I Shot Andy Warhol,67,34,222
+1008,Stealing Beauty,218,2,236
+1009,Basquiat,220,13,1
+1010,2 Days in the Valley,11,136,171
+1011,Private Parts,41,108,12
+1012,Anaconda,238,192,23
+1013,Romy and Michele's High School Reunion,217,37,161
+1014,Shiloh,159,147,248
+1015,Con Air,15,126,9
+1016,Trees Lounge,236,219,147
+1017,Tie Me Up! Tie Me Down!,124,191,143
+1018,The Die xue shuang xiong (Killer),108,29,178
+1019,Gaslight,100,240,188
+1020,8 1/2,108,170,140
+1021,"Fast, Cheap & Out of Control",92,196,251
+1022,Fathers' Day,150,200,244
+1023,Mrs. Dalloway,59,25,239
+1024,Fire Down Below,151,85,21
+1025,The Lay of the Land,6,22,5
+1026,The Shooter,68,234,54
+1027,Grumpier Old Men,31,235,252
+1028,Jury Duty,6,224,225
+1029,The Beverly Hillbillies,159,252,202
+1030,Lassie,6,63,244
+1031,Little Big League,188,171,83
+1032,Homeward Bound II: Lost in San Francisco,227,86,115
+1033,The Quest,68,35,155
+1034,Cool Runnings,86,192,238
+1035,Drop Dead Fred,236,227,10
+1036,Grease 2,213,125,1
+1037,Switchback,59,133,164
+1038,Hamlet,132,164,234
+1039,Two if by Sea,151,153,65
+1040,Forget Paris,132,170,226
+1041,Just Cause,146,44,16
+1042,Rent-a-Kid,188,11,213
+1043,The Paper,150,10,149
+1044,Fearless,188,55,14
+1045,Malice,82,126,9
+1046,Multiplicity,86,172,177
+1047,She's the One,241,242,102
+1048,House Arrest,213,216,104
+1049,The Ghost and Mrs. Muir,169,126,9
+1050,The Associate,158,89,107
+1051,Dracula: Dead and Loving It,55,139,1
+1052,Now and Then,110,126,9
+1053,Mr. Wrong,27,233,5
+1054,A Simple Twist of Fate,142,126,9
+1055,Cronos,223,72,109
+1056,The Pallbearer,100,11,229
+1057,The War,209,177,109
+1058,Don't Be a Menace to South Central While Drinking Your Juice in the Hood,163,126,9
+1059,The Adventures of Pinocchio,55,92,88
+1060,The Evening Star,78,119,239
+1061,Four Days in September,159,0,54
+1062,A Little Princess,3,233,132
+1063,Crossfire,4,160,202
+1064,Koyaanisqatsi,220,62,228
+1065,Balto,213,170,55
+1066,Bottle Rocket,67,9,140
+1067,"The Star Maker (Uomo delle stelle, L')",223,160,64
+1068,Amateur,55,34,100
+1069,Living in Oblivion,100,54,150
+1070,Party Girl,188,142,234
+1071,A Pyromaniac's Love Story,80,221,85
+1072,Shallow Grave,108,42,123
+1073,Reality Bites,86,101,90
+1074,A Man of No Importance,187,126,9
+1075,The Pagemaster,213,61,154
+1076,Love and a .45,67,118,171
+1077,Oliver & Company,241,173,5
+1078,Joe's Apartment,236,232,35
+1079,Celestial Clockwork,6,229,61
+1080,Curdled,129,129,165
+1081,Female Perversions,78,210,0
+1082,Albino Alligator,128,126,9
+1083,Anne Frank Remembered,218,243,254
+1084,Carried Away,93,83,241
+1085,It's My Party,241,26,12
+1086,Bloodsport 2,57,208,157
+1087,Double Team,68,182,6
+1088,Speed 2: Cruise Control,78,147,39
+1089,Sliver,54,126,9
+1090,Pete's Dragon,92,194,24
+1091,Dear God,151,66,174
+1092,Live Nude Girls,220,34,227
+1093,A Thin Line Between Love and Hate,6,160,6
+1094,High School High,228,126,9
+1095,Commandments,6,234,249
+1096,"Hate (Haine, La)",199,227,102
+1097,Flirting With Disaster,170,53,47
+1098,"Red Firecracker, Green Firecracker",93,80,40
+1099,What Happened Was...,14,126,9
+1100,Six Degrees of Separation,130,126,9
+1101,Two Much,223,90,205
+1102,Trust,200,126,9
+1103,C'est arrivé près de chez vous,241,221,6
+1104,Firestorm,209,221,243
+1105,The Newton Boys,150,170,57
+1106,Beyond Rangoon,223,40,190
+1107,Feast of July,80,230,41
+1108,Death and the Maiden,143,191,36
+1109,Tank Girl,213,88,22
+1110,Double Happiness,32,126,9
+1111,Cobb,28,116,81
+1112,Mrs. Parker and the Vicious Circle,124,173,150
+1113,Faithful,220,241,104
+1114,Twelfth Night,132,0,243
+1115,The Mark of Zorro,68,215,204
+1116,Surviving Picasso,57,90,170
+1117,Up in Smoke,31,132,44
+1118,Some Kind of Wonderful,150,31,184
+1119,I'm Not Rappaport,11,125,36
+1120,"The Umbrellas of Cherbourg (Parapluies de Cherbourg, Les)",51,89,41
+1121,They Made Me a Criminal,6,16,5
+1122,The Last Time I Saw Paris,6,3,205
+1123,A Farewell to Arms,100,103,223
+1124,The Innocents,159,234,61
+1125,The Old Man and the Sea,116,51,35
+1126,The Truman Show,59,133,61
+1127,Heidi Fleiss: Hollywood Madam ,55,227,207
+1128,Chungking Express,39,63,60
+1129,Jupiter's Wife,6,45,9
+1130,Safe,69,119,11
+1131,Feeling Minnesota,236,88,97
+1132,Escape to Witch Mountain,124,139,253
+1133,Get on the Bus,93,239,189
+1134,The Doors,181,251,245
+1135,Ghosts of Mississippi,36,116,59
+1136,Beautiful Thing,218,125,131
+1137,Best Men,6,111,63
+1138,Hackers,209,91,230
+1139,The Road to Wellville,8,8,244
+1140,The War Room,69,114,24
+1141,When We Were Kings,20,176,100
+1142,Hard Eight,220,77,168
+1143,The Quiet Room,26,26,26
+1144,Blue Chips,220,91,138
+1145,Calendar Girl,6,182,202
+1146,My Family,143,243,204
+1147,Tom & Viv,208,126,9
+1148,Walkabout,18,126,9
+1149,Last Dance,227,168,6
+1150,Original Gangstas,71,253,240
+1151,In Love and War,125,153,30
+1152,Backbeat,181,175,244
+1153,Alphaville,55,3,137
+1154,"Rendezvous in Paris (Rendez-vous de Paris, Les)",57,149,41
+1155,Cyclo,80,37,138
+1156,The Relic,50,126,9
+1157,"Fille seule, La (A Single Girl)",241,89,176
+1158,Stalker,241,3,11
+1159,Love! Valour! Compassion!,93,166,227
+1160,Palookaville,78,193,229
+1161,Phat Beach,6,229,152
+1162,The Portrait of a Lady,238,248,168
+1163,Zeus and Roxanne,55,35,41
+1164,Big Bully,6,37,85
+1165,Love & Human Remains,88,134,221
+1166,The Sum of Us,100,89,250
+1167,Little Buddha,188,47,157
+1168,Fresh,93,54,228
+1169,Spanking the Monkey,240,85,89
+1170,Wild Reeds,93,85,171
+1171,The Women,100,72,99
+1172,Bliss,6,118,198
+1173,Caught,93,252,20
+1174,Hugo Pool,78,96,225
+1175,Welcome To Sarajevo,59,90,92
+1176,Dunston Checks In,132,22,61
+1177,Major Payne,69,182,137
+1178,Man of the House,6,231,244
+1179,I Love Trouble,172,172,230
+1180,A Low Down Dirty Shame,181,181,96
+1181,Cops and Robbersons,55,37,192
+1182,The Cowboy Way,159,122,171
+1183,The Endless Summer 2,159,37,1
+1184,In the Army Now,81,77,152
+1185,The Inkwell,227,208,85
+1186,Switchblade Sisters,159,227,118
+1187,Young Guns II,41,110,230
+1188,Prefontaine,88,211,109
+1189,That Old Feeling,209,204,96
+1190,A Letter From Death Row,6,63,244
+1191,The Boys of St. Vincent,28,89,59
+1192,Before the Rain (Pred dozhdot),199,77,57
+1193,Once Were Warriors,37,126,9
+1194,Strawberry and Chocolate (Fresa y chocolate),57,14,116
+1195,"Savage Nights (Nuits fauves, Les)",6,182,165
+1196,A Family Thing,218,71,14
+1197,Purple Noon,11,87,161
+1198,Cemetery Man (Dellamorte Dellamore),68,116,123
+1199,Kim,69,111,165
+1200,Marlene Dietrich: Shadow and Light ,6,63,244
+1201,"Maybe, Maybe Not (Bewegte Mann, Der)",6,139,67
+1202,Top Hat,28,5,171
+1203,To Be or Not to Be,36,34,50
+1204,The Secret Agent,22,213,225
+1205,Amos & Andrew,226,126,9
+1206,Jade,213,223,208
+1207,Kiss of Death,223,129,67
+1208,Mixed Nuts,151,139,64
+1209,Virtuosity,188,78,126
+1210,Blue Sky,167,126,9
+1211,Flesh and Bone,159,160,176
+1212,Guilty as Sin,6,229,42
+1213,In the Realm of the Senses (Ai no corrida),93,139,176
+1214,Barb Wire,22,224,227
+1215,Kissed,100,182,60
+1216,Assassins,213,236,65
+1217,Friday,78,78,141
+1218,A Goofy Movie,80,219,102
+1219,Higher Learning,20,14,91
+1220,When a Man Loves a Woman,241,195,123
+1221,Judgment Night,218,21,127
+1222,King of the Hill,69,197,81
+1223,The Scout,6,34,79
+1224,Angus,220,193,42
+1225,Night Falls on Manhattan,80,162,176
+1226,A Awfully Big Adventuren,11,35,137
+1227,Under Siege 2: Dark Territory,124,47,251
+1228,Poison Ivy II,78,10,243
+1229,Ready to Wear (Pret-A-Porter),70,50,167
+1230,Marked for Death,56,126,9
+1231,Madonna: Truth or Dare,227,194,41
+1232,Nénette et Boni,69,211,12
+1233,Chairman of the Board,6,37,165
+1234,The Big Bang Theory,6,63,244
+1235,"Other Voices, Other Rooms",6,63,244
+1236,Twisted,6,96,85
+1237,Full Speed,22,6,178
+1238,Cutthroat Island,220,208,236
+1239,Ghost in the Shell (Kokaku kidotai),22,220,105
+1240,The Van,195,195,152
+1241,"The Old Lady Who Walked in the Sea (Vieille qui marchait dans la mer, La)",57,14,39
+1242,Night Flier,6,45,167
+1243,Metro,236,81,244
+1244,Gridlock'd,159,147,156
+1245,Bushwhacked,57,202,138
+1246,Bad Girls,6,126,165
+1247,Blink,86,28,151
+1248,For Love or Money,57,152,212
+1249,Best of the Best 3: No Turning Back,100,111,96
+1250,A Chef in Love,62,87,167
+1251,"Contempt (Mépris, Le)",188,69,104
+1252,The Tie That Binds,6,214,152
+1253,Gone Fishin',6,139,202
+1254,Broken English,57,211,52
+1255,The Designated Mourner,6,96,202
+1256,The Designated Mourner,6,139,0
+1257,Trial and Error,220,25,49
+1258,Pie in the Sky,6,45,22
+1259,Total Eclipse,100,91,94
+1260,The Run of the Country,57,197,78
+1261,Walking and Talking,155,126,9
+1262,Foxfire,80,203,63
+1263,Nothing to Lose,159,155,197
+1264,Star Maps,100,57,60
+1265,Bread and Chocolate (Pane e cioccolata),80,110,147
+1266,Clockers,80,31,24
+1267,Bitter Moon,80,18,209
+1268,Love in the Afternoon,57,118,172
+1269,Life with Mikey,68,182,114
+1270,North,80,233,44
+1271,Talking About Sex,140,187,229
+1272,Color of Night,124,213,39
+1273,Robocop 3,6,221,165
+1274,Killer (Bulletproof Heart),80,111,149
+1275,Sunset Park,6,229,134
+1276,Set It Off,144,144,144
+1277,Selena,236,165,123
+1278,Wild America,227,160,1
+1279,Gang Related,80,32,100
+1280,Manny & Lo,205,126,9
+1281,The Grass Harp,209,75,166
+1282,Out to Sea,57,26,240
+1283,Before and After,209,53,224
+1284,Princess Caraboo,177,126,9
+1285,Shall We Dance?,220,94,133
+1286,Ed,6,63,244
+1287,Denise Calls Up,78,183,109
+1288,Jack and Sarah,223,63,152
+1289,Country Life,6,63,244
+1290,Celtic Pride,69,30,19
+1291,A Simple Wish,6,63,244
+1292,Star Kid,6,149,120
+1293,Ayn Rand: A Sense of Life,6,37,227
+1294,Kicked in the Head,78,218,55
+1295,Indian Summer,74,224,157
+1296,Love Affair,247,181,135
+1297,The Band Wagon,58,184,131
+1298,Penny Serenade,227,223,78
+1299,'Til There Was You,80,155,19
+1300,Stripes,72,126,9
+1301,Late Bloomers,22,187,199
+1302,The Getaway,90,240,84
+1303,New York Cop,6,63,244
+1304,National Lampoon's Senior Trip,220,0,157
+1305,Delta of Venus,6,63,244
+1306,Carmen Miranda: Bananas Is My Business,6,63,244
+1307,Babyfever,6,63,244
+1308,A Very Natural Thing,6,63,244
+1309,A Walk in the Sun,6,63,244
+1310,Waiting to Exhale,51,149,152
+1311,The Pompatus of Love,80,0,109
+1312,Palmetto,27,134,211
+1313,Surviving the Game,159,230,56
+1314,Inventing the Abbotts,162,141,167
+1315,The Horse Whisperer,11,210,73
+1316,The Journey of August King,22,226,149
+1317,Catwalk,6,63,244
+1318,The Neon Bible,100,229,63
+1319,Homage,6,63,244
+1320,Open Season,57,133,202
+1321,Metisse (Café au Lait),209,68,176
+1322,The Wooden Man's Bride (Wu Kui),6,63,243
+1323,Loaded,6,63,149
+1324,August,6,63,244
+1325,Boys,57,168,174
+1326,Captives,6,63,244
+1327,Of Love and Shadows,62,62,62
+1328,The Low Life,6,63,244
+1329,An Unforgettable Summer,11,77,241
+1330,"The Last Klezmer: Leopold Kozlowski, His Life and Music",231,176,173
+1331,My Life and Times With Antonin Artaud (En compagnie d'Antonin Artaud),159,57,96
+1332,Midnight Dancers (Sibak),245,40,245
+1333,Somebody to Love,6,63,244
+1334,American Buffalo,227,141,147
+1335,Kazaam,11,32,83
+1336,Larger Than Life,227,207,176
+1337,Two Deaths,6,211,154
+1338,Stefano Quantestorie,6,63,244
+1339,The Crude Oasis,6,63,244
+1340,Hedd Wyn,6,63,244
+1341,"The Convent (Convento, O)",6,182,165
+1342,Lotto Land,6,63,244
+1343,The Story of Xinghua,159,168,85
+1344,The Day the Sun Turned Cold (Tianguo niezi),170,170,170
+1345,Dingo,78,141,61
+1346,The Ballad of Narayama (Narayama Bushiko),6,37,252
+1347,Every Other Weekend,6,63,244
+1348,Mille bolle blu,6,63,244
+1349,Crows and Sparrows,6,63,244
+1350,Lover's Knot,227,96,176
+1351,Shadow of Angels (Schatten der Engel),6,63,244
+1352,1-900,199,199,199
+1353,Venice/Venice,6,63,244
+1354,Infinity,100,208,22
+1355,Ed's Next Move,6,168,165
+1356,For the Moment,11,111,61
+1357,The Deadly Cure,88,126,42
+1358,Boys in Venice,6,63,244
+1359,The Sexual Life of the Belgians,6,63,244
+1360,The Search for One-eye Jimmy,22,197,96
+1361,American Strays,213,213,213
+1362,The Leopard Son,6,63,244
+1363,Bird of Prey,6,63,244
+1364,Johnny 100 Pesos,6,63,244
+1365,JLG/JLG - autoportrait de décembre,6,63,244
+1366,Faust,100,227,250
+1367,Mina Tannenbaum,55,182,168
+1368,"The Forbidden Christ (Cristo proibito, Il)",6,211,61
+1369,I Can't Sleep (J'ai pas sommeil),6,22,165
+1370,The Machine,6,63,244
+1371,The Stranger,57,208,149
+1372,Good Morning,6,63,244
+1373,Falling in Love Again,6,63,244
+1374,The Cement Garden,93,221,166
+1375,Meet Wally Sparks,100,229,104
+1376,Hotel de Love,6,150,171
+1377,Rhyme & Reason,22,207,111
+1378,Love and Other Catastrophes,231,85,213
+1379,Hollow Reed,78,96,9
+1380,Losing Chase,238,228,238
+1381,"Bonheur, Le",78,163,206
+1382,The Second Jungle Book: Mowgli & Baloo,6,229,249
+1383,Squeeze,6,63,244
+1384,Roseanna's Grave (For Roseanna),6,9,225
+1385,Tetsuo II: Body Hammer,159,167,152
+1386,Fall,6,63,244
+1387,Gabbeh,100,139,242
+1388,Mondo,6,96,13
+1389,The Innocent Sleep,6,63,244
+1390,For Ever Mozart,6,63,244
+1391,The Locusts,80,202,165
+1392,Stag,6,255,60
+1393,Swept from the Sea,6,111,157
+1394,Hurricane Streets,159,61,42
+1395,Stonewall,151,181,152
+1396,Of Human Bondage,6,63,244
+1397,Anna,6,96,166
+1398,Stranger in the House,223,182,178
+1399,Picture Bride,220,72,0
+1400,M. Butterfly,68,197,214
+1401,"Ciao, Professore!",80,87,96
+1402,Caro Diario (Dear Diary),100,83,109
+1403,Withnail and I,80,91,41
+1404,Boy's Life 2,6,85,165
+1405,When Night Is Falling,113,113,113
+1406,The Specialist,11,129,105
+1407,Gordy,6,63,244
+1408,The Swan Princess,69,239,5
+1409,Harlem,88,194,147
+1410,Barbarella,227,107,168
+1411,Land Before Time III: The Time of the Great Giving (19,57,234,63
+1412,Street Fighter,68,32,243
+1413,Coldblooded,6,63,244
+1414,The Next Karate Kid,124,45,192
+1415,No Escape,213,173,152
+1416,The Turning,6,211,119
+1417,The Joy Luck Club,80,110,111
+1418,Highlander III: The Sorcerer,162,162,162
+1419,Gilligan's Island: The Movie,6,63,244
+1420,My Crazy Life (Mi vida loca),179,126,9
+1421,Suture,188,13,125
+1422,The Walking Dead,6,126,234
+1423,I Like It Like That,231,255,202
+1424,I'll Do Anything,71,253,234
+1425,Grace of My Heart,100,221,161
+1426,Drunks,76,211,76
+1427,SubUrbia,11,97,85
+1428,Sliding Doors,6,208,249
+1429,Ill Gotten Gains,78,208,155
+1430,Legal Deceit,68,214,43
+1431,The Mighty,6,63,244
+1432,Men of Means,6,208,149
+1433,Shooting Fish,78,37,103
+1434,"Steal Big, Steal Little",213,202,105
+1435,Mr. Jones,213,179,104
+1436,House Party 3,227,170,94
+1437,Panther,223,208,234
+1438,Jason's Lyric,124,212,109
+1439,Above the Rim,146,181,186
+1440,Moonlight and Valentino,69,103,130
+1441,The Scarlet Letter,11,135,135
+1442,8 Seconds,6,207,165
+1443,That Darn Cat!,68,236,132
+1444,Ladybird Ladybird,69,90,67
+1445,"Bye Bye, Love",146,0,213
+1446,Century,6,63,244
+1447,My Favorite Season,6,207,165
+1448,Pather Panchali,93,97,174
+1449,Golden Earrings,220,35,174
+1450,Foreign Correspondent,247,26,94
+1451,Lady of Burlesque,6,63,244
+1452,Angel on My Shoulder,6,63,244
+1453,Angel and the Badman,11,204,104
+1454,The Outlaw,6,234,244
+1455,Beat the Devil,100,252,112
+1456,Love Is All There Is,6,63,244
+1457,A Damsel in Distress,6,63,244
+1458,Madame Butterfly,68,80,139
+1459,Sleepover,6,63,244
+1460,Here Comes Cookie,6,63,244
+1461,"Thieves (Voleurs, Les)",57,239,109
+1462,"Boys, Les",6,63,244
+1463,The Stars Fell on Henrietta,6,63,244
+1464,Last Summer in the Hamptons,6,141,120
+1465,Margaret's Museum,6,187,22
+1466,The Saint of Fort Washington,213,239,154
+1467,The Cure,80,83,105
+1468,Tom and Huck,124,30,185
+1469,Gumby: The Movie,188,229,192
+1470,Hideaway,145,126,9
+1471,"The Visitors (Visiteurs, Les)",6,221,167
+1472,The Little Princess,88,71,250
+1473,Nina Takes a Lover,86,87,242
+1474,Bhaji on the Beach,100,87,166
+1475,Raw Deal,6,63,244
+1476,Nightwatch,6,63,244
+1477,Dead Presidents,223,192,17
+1478,Reckless,57,83,237
+1479,Herbie Rides Again,57,167,253
+1480,S.F.W.,6,96,120
+1481,The Gate of Heavenly Peace,6,63,42
+1482,The Man in the Iron Mask,6,234,192
+1483,The Jerky Boys,90,0,138
+1484,"Colonel Chabert, Le",100,111,5
+1485,Girl in the Cadillac,6,63,244
+1486,Even Cowgirls Get the Blues,68,96,209
+1487,Germinal,22,181,137
+1488,Chasers,22,190,239
+1489,Fausto,124,182,149
+1490,Tough and Deadly,223,87,227
+1491,Window to Paris,6,96,22
+1492,A Modern Affair,6,63,244
+1493,"Mostro, Il",6,63,244
+1494,Flirt,69,250,22
+1495,Carpool,80,226,176
+1496,The Line King: Al Hirschfeld,93,68,161
+1497,Farmer & Chase,55,18,169
+1498,Grosse Fatigue,212,126,9
+1499,Santa with Muscles,227,87,214
+1500,Prisoner of the Mountains (Kavkazsky Plennik),159,168,198
+1501,Naked in New York,6,63,244
+1502,Gold Diggers: The Secret of Bear Mountain,213,177,122
+1503,"Bewegte Mann, Der",90,90,40
+1504,Killer: A Journal of Murder,6,87,61
+1505,Nelly & Monsieur Arnaud,247,45,85
+1506,Three Lives and Only One Death,6,126,104
+1507,The Babysitter,55,63,178
+1508,Getting Even with Dad,36,223,36
+1509,Mad Dog Time,6,126,178
+1510,Children of the Revolution,209,202,176
+1511,The World of Apu (Apur Sansar),240,207,40
+1512,Sprung,6,63,244
+1513,Dream With the Fishes,80,87,147
+1514,Wings of Courage,80,63,9
+1515,The Wedding Gift,57,145,63
+1516,Race the Sun,57,77,105
+1517,Losing Isaiah,86,197,187
+1518,New Jersey Drive,6,187,174
+1519,The Fear,51,227,23
+1520,Mr. Wonderful,80,233,35
+1521,Trial by Jury,6,214,5
+1522,A Good Man in Africa,6,63,244
+1523,Kaspar Hauser,57,195,243
+1524,The Object of My Affection,6,63,244
+1525,Witness,6,63,244
+1526,Senseless,6,63,244
+1527,Nowhere,6,229,174
+1528,Underground,100,229,239
+1529,Jefferson in Paris,100,35,151
+1530,Far From Home: The Adventures of Yellow Dog,181,160,116
+1531,Foreign Student,6,63,244
+1532,I Don't Want to Talk About It (De eso no se habla),6,63,244
+1533,Twin Town,100,239,191
+1534,"Enfer, L'",6,87,191
+1535,Aiqing wansui,6,63,149
+1536,Cosi,100,226,85
+1537,All Over Me,223,168,109
+1538,Being Human,6,63,244
+1539,The Amazing Panda Adventure,78,160,24
+1540,"The Beans of Egypt, Maine",80,57,5
+1541,The Scarlet Letter,231,229,42
+1542,Johns,100,108,120
+1543,It Takes Two,227,197,237
+1544,Frankie Starlight,6,126,154
+1545,Shadows (Cienie),6,63,244
+1546,The Show,6,63,249
+1547,The Courtyard,6,63,244
+1548,Dream Man,6,63,244
+1549,Destiny Turns on the Radio,100,35,96
+1550,The Glass Shield,6,255,152
+1551,The Hunted,57,35,161
+1552,The Underneath,240,57,112
+1553,Safe Passage,100,111,176
+1554,The Secret Adventures of Tom Thumb,247,160,137
+1555,Condition Red,6,63,244
+1556,Yankee Zulu,6,63,244
+1557,Aparajito,6,223,151
+1558,Hostile Intentions,6,63,244
+1559,Clean Slate (Coup de Torchon),57,221,120
+1560,Tigrero: A Film That Was Never Made,6,63,244
+1561,"The Eye of Vichy (Oeil de Vichy, L')",6,63,244
+1562,"The Promise (Versprechen, Das)",6,63,244
+1563,To Cross the Rubicon,6,63,244
+1564,Daens,6,63,244
+1565,The Man from Down Under,6,63,244
+1566,Careful,6,63,244
+1567,Vermont Is For Lovers,6,63,244
+1568,"Vie est belle, La (Life is Rosey)",6,63,244
+1569,Quartier Mozart,6,63,244
+1570,Touki Bouki (Journey of the Hyena),6,63,244
+1571,Wend Kuuni (God's Gift),6,63,244
+1572,Spirits of the Dead (Tre passi nel delirio),6,63,244
+1573,Pharaoh's Army,6,63,244
+1574,"I, Worst of All (Yo, la peor de todas)",6,63,244
+1575,A Hungarian Fairy Tale,6,63,244
+1576,"Death in the Garden (Mort en ce jardin, La)",6,63,244
+1577,"Collectionneuse, La",6,16,166
+1578,Baton Rouge,6,63,244
+1579,Liebelei,6,63,244
+1580,The Woman in Question,6,63,244
+1581,T-Men,6,63,244
+1582,The Invitation (Zaproszenie),6,63,244
+1583,"Symphonie pastorale, La",6,63,244
+1584,American Dream,6,61,9
+1585,Lashou shentan,6,63,244
+1586,Terror in a Texas Town,6,63,244
+1587,Salut cousin!,6,63,244
+1588,Schizopolis,6,22,149
+1589,"To Have, or Not",6,63,244
+1590,Duoluo tianshi,6,126,244
+1591,The Magic Hour,11,16,165
+1592,Death in Brunswick,6,87,120
+1593,Everest,6,118,248
+1594,Shopping,6,63,244
+1595,Nemesis 2: Nebula,6,63,244
+1596,Romper Stomper,6,211,121
+1597,City of Industry,93,0,209
+1598,Someone Else's America,22,197,23
+1599,Guantanamera,68,110,90
+1600,Office Killer,6,63,244
+1601,A Price Above Rubies,6,45,120
+1602,Angela,6,207,111
+1603,He Walked by Night,11,6,175
+1604,Love Serenade,6,35,165
+1605,Deceiver,6,63,244
+1606,Hurricane Streets,11,45,165
+1607,Buddy,6,63,244
+1608,B*A*P*S,6,22,178
+1609,"Truth or Consequences, N.M.",6,234,249
+1610,Intimate Relations,100,133,120
+1611,The Leading Man,57,208,35
+1612,Tokyo Fist,6,63,244
+1613,The Reluctant Debutante,11,207,178
+1614,Warriors of Virtue,6,65,127
+1615,Desert Winds,150,252,214
+1616,Hugo Pool,6,37,244
+1617,King of New York,6,63,244
+1618,All Things Fair,93,92,242
+1619,The Sixth Man,22,14,134
+1620,Butterfly Kiss,6,63,244
+1621,"Paris, France",6,63,244
+1622,"Cérémonie, La",159,91,104
+1623,Hush,6,63,244
+1624,Nightwatch,6,63,244
+1625,Nobody Loves Me (Keiner liebt mich),6,63,244
+1626,The Wife,6,63,244
+1627,Lamerica,93,229,166
+1628,Nico Icon,146,168,214
+1629,The Silence of the Palace (Saimt el Qusur),159,226,165
+1630,The Slingshot,57,223,42
+1631,Land and Freedom (Tierra y libertad),55,37,202
+1632,Á köldum klaka (Cold Fever),227,37,239
+1633,Etz Hadomim Tafus (Under the Domin Tree),6,63,244
+1634,Two Friends ,6,37,41
+1635,Brothers in Trouble,6,103,22
+1636,Girls Town,92,92,9
+1637,Normal Life,6,126,120
+1638,Bitter Sugar (Azucar Amargo),78,118,63
+1639,The Eighth Day,11,255,35
+1640,Dadetown,6,167,167
+1641,Some Mother's Son,68,139,214
+1642,Angel Baby,52,69,212
+1643,Sudden Manhattan,6,63,244
+1644,The Butcher Boy,218,89,109
+1645,Men With Guns,78,87,60
+1646,Hana-bi,6,126,225
+1647,"Niagara, Niagara",6,63,244
+1648,The Big One,6,96,120
+1649,The Butcher Boy,6,63,96
+1650,The Spanish Prisoner,11,45,96
+1651,Temptress Moon (Feng Yue),20,202,20
+1652,Entertaining Angels: The Dorothy Day Story,6,63,244
+1653,Chairman of the Board,6,63,244
+1654,The Favor,6,63,244
+1655,Little City,6,63,244
+1656,Target,81,37,81
+1657,The Substance of Fire,159,168,35
+1658,Getting Away With Murder,6,63,244
+1659,Small Faces,6,63,244
+1660,The New Age,6,63,244
+1661,Rough Magic,6,63,244
+1662,Nothing Personal,6,63,244
+1663,8 Heads in a Duffel Bag,6,207,165
+1664,A Brother's Kiss,6,63,244
+1665,Ripe,6,63,244
+1666,The Next Step,6,63,244
+1667,Wedding Bell Blues,6,63,244
+1668,MURDER and murder,6,63,244
+1669,Tainted,6,63,244
+1670,A Further Gesture,6,63,244
+1671,Kika,6,63,244
+1672,Mirage,6,63,244
+1673,Mamma Roma,6,63,244
+1674,The Sunchaser,6,126,225
+1675,The War at Home,6,63,244
+1676,Sweet Nothing,11,110,152
+1677,Mat' i syn,6,63,244
+1678,B. Monkey,6,87,96
+1679,Sliding Doors,6,63,244
+1680,You So Crazy,6,131,24
+1681,Scream of Stone (Schrei aus Stein),80,234,63
+1682,<PAD>,6,63,244
